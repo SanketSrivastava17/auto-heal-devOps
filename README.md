@@ -1,5 +1,7 @@
 # AutoHeal: Self-Healing Infrastructure Demo
 
+**Live demo:** https://auto-heal-dev-ops.vercel.app
+
 AutoHeal is a demonstration of a self-healing system. It allows you to trigger faults in a service and watch as the system detects the issue and automatically remediates it.
 
 ## Architecture
